@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>COCKY 포트폴리오</title>
+<meta name="description" content="광고 기획 · 집행 · 데이터 취합, 디자인 · 개발 · 영상">
+<meta property="og:type" content="website">
+<meta property="og:title" content="COCKY 포트폴리오">
+<meta property="og:description" content="광고 기획 · 집행 · 데이터 취합, 디자인 · 개발 · 영상">
+<meta property="og:url" content="https://cockyofficial.github.io/portfolio/marketing/">
+<meta property="og:image" content="https://cockyofficial.github.io/portfolio/marketing/img/og.jpg">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+@font-face{font-family:Pretendard;src:url(fonts/Pretendard.woff2) format("woff2");font-weight:45 920;font-display:swap}
+:root{color-scheme:light;--navy:#17365c;--ink:#111;--sub:#5c5c60;--line:#d9d9d9;--gray:#f1f1f1;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font:400 17px/1.6 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:#fff;word-break:keep-all;letter-spacing:-.01em;-webkit-font-smoothing:antialiased}
+img,video{display:block;width:100%;height:auto}a{color:inherit;text-decoration:none}ul,ol{list-style:none}
+.w{max-width:calc(1080px + 2*var(--pad));margin:0 auto;padding:0 var(--pad)}
+h1,h2,h3{letter-spacing:-.045em;line-height:1.15;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(28px,2.9vw,38px)}h3{font-size:clamp(20px,1.6vw,22px);line-height:1.3;letter-spacing:-.035em}
+:focus-visible{outline:3px solid var(--navy);outline-offset:4px}
+.nav{position:fixed;left:0;right:0;top:0;z-index:9;color:#fff;transition:background .25s,color .25s}.nav img{filter:invert(1);transition:filter .25s}.nav.on{background:#fff;color:var(--ink);box-shadow:0 1px 0 var(--line)}.nav.on img{filter:none}
+.nav .w{display:flex;align-items:center;justify-content:space-between;height:68px}
+.nav img{width:112px}.nav ul{display:flex;gap:clamp(16px,2.6vw,36px)}.nav li a{display:block;padding:12px 0;font-size:17px;font-weight:600}.nav li a:hover{text-decoration:underline;text-underline-offset:6px}
+.nav .tel{display:none;font-weight:700;padding:12px 0}
+
+.top{position:relative;overflow:hidden;isolation:isolate;background:#132e50;color:#fff;padding-top:clamp(150px,17vw,236px)}
+.top picture img{position:absolute;inset:0;z-index:-1;height:100%;object-fit:cover;object-position:100% 40%}
+h1{white-space:nowrap;font-size:clamp(30px,3.85vw,54px);line-height:1.16;letter-spacing:-.05em}h1 em{font-style:normal}
+
+.do{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:clamp(72px,10vw,150px);padding:24px 0 48px;border-top:1px solid rgba(255,255,255,.35)}
+.do b{display:block;font-size:20px;letter-spacing:-.03em}.do p{margin-top:6px;color:#d5e1ee;line-height:1.7}
+
+.mk>.w{padding-top:clamp(48px,5.4vw,76px);padding-bottom:44px;max-width:none;padding-left:max(var(--pad),calc((100vw - 1080px)/2));padding-right:max(var(--pad),calc((100vw - 1080px)/2));background:linear-gradient(180deg,#fff 0,#e2ecf7 100%)}
+.mk h2{font-size:18px;font-weight:700}
+.amt{color:var(--navy);font-size:clamp(40px,3.9vw,54px);font-weight:800;letter-spacing:-.07em;line-height:1;margin:10px 0 0 -.03em;white-space:nowrap}.amt small{font-size:.6em;letter-spacing:-.05em;margin-left:.12em}
+.mk .r{display:flex;flex-wrap:wrap;gap:20px clamp(40px,7vw,110px);margin-top:24px}
+.mk .r b{display:block;font-size:19px;letter-spacing:-.03em}.mk .r span{color:#4b5058}
+.dash{background:linear-gradient(180deg,#e2ecf7 0,#c6daee 40%,#e6eff8 74%,#fff 100%)}
+.dash .w{position:relative}.dash img{box-shadow:0 22px 44px -22px rgba(23,54,92,.5)}
+.after{padding:20px 0 clamp(56px,6.4vw,92px)}.after .n{color:var(--sub);font-size:15px}
+.run{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px;margin-top:clamp(40px,4vw,56px)}
+.run dl div{display:grid;grid-template-columns:6em minmax(0,1fr);padding:12px 0;border-bottom:1px solid var(--line);font-size:17px}.run dl div:first-child{padding-top:0}.run dt{font-weight:700}
+
+.ads{background:var(--gray);padding:clamp(56px,6.4vw,92px) 0}
+.im{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:32px}.im .cap{margin-top:12px;font-size:16px}.pair{display:grid;grid-template-columns:16fr 9fr;gap:6px}
+.cap{margin-top:14px;color:var(--sub);font-size:17px}
+.sh{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:clamp(40px,4.6vw,64px)}
+.ar{display:flex;gap:6px;flex:none}.ar button{width:46px;height:46px;border:0;background:var(--ink);color:#fff;font:600 19px/1 Pretendard,sans-serif;cursor:pointer}.ar button:disabled{background:#cfcfcf;color:#fff;cursor:default}
+.sl{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;overscroll-behavior-x:contain;margin-top:18px;padding:0 max(var(--pad),calc((100vw - 1080px)/2));scroll-padding-left:max(var(--pad),calc((100vw - 1080px)/2))}.sl::-webkit-scrollbar{display:none}
+.sl img{flex:0 0 clamp(230px,20vw,290px);width:clamp(230px,20vw,290px);scroll-snap-align:start}
+
+.dev{padding:clamp(56px,6.4vw,92px) 0 48px}
+.go{display:inline-block;padding:12px 20px;background:var(--navy);color:#fff;font-weight:700;white-space:nowrap}.go:hover{background:var(--ink)}
+
+
+.film{color:#fff;--f:clamp(150px,17vw,250px);background:linear-gradient(180deg,#ffffff calc(var(--f)*0),#f8f9fa calc(var(--f)*0.1),#e6e9ed calc(var(--f)*0.2),#ccd2da calc(var(--f)*0.3),#acb5c1 calc(var(--f)*0.4),#8996a8 calc(var(--f)*0.5),#66788e calc(var(--f)*0.6),#465b76 calc(var(--f)*0.7),#2c4462 calc(var(--f)*0.8),#1a3455 calc(var(--f)*0.9),#132e50 calc(var(--f)*1),#132e50 calc(100% - var(--f)*1),#1a3455 calc(100% - var(--f)*0.9),#2c4462 calc(100% - var(--f)*0.8),#465b76 calc(100% - var(--f)*0.7),#66788e calc(100% - var(--f)*0.6),#8996a8 calc(100% - var(--f)*0.5),#acb5c1 calc(100% - var(--f)*0.4),#ccd2da calc(100% - var(--f)*0.3),#e6e9ed calc(100% - var(--f)*0.2),#f8f9fa calc(100% - var(--f)*0.1),#ffffff calc(100% - var(--f)*0));padding:calc(var(--f) + 14px) 0}
+
+.film h2+.cap{margin-top:8px;color:#d5e1ee;font-size:16px}.film :focus-visible{outline-color:#fff}
+.fm{background:#fff;color:var(--ink);box-shadow:0 0 0 1px rgba(17,24,39,.08),0 16px 36px -18px rgba(19,46,80,.35);display:block}
+.film .fm{box-shadow:0 24px 50px -24px rgba(0,0,0,.6)}.film .fm :focus-visible{outline-color:var(--navy)}
+.fm.first{margin-top:30px}.gap{margin-top:20px}
+.fm.big{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);align-items:stretch}
+.fm video,.fm .ph img{width:100%;aspect-ratio:16/9;object-fit:cover}.fm video{background:#111}.fm .ph{display:block;border-bottom:1px solid var(--line)}.fm .ph img{object-position:left top}
+.fm.big .ph{border-bottom:0;border-right:1px solid var(--line)}.fm.big .ph img,.fm.big video{height:100%}
+.fm>div{padding:24px 28px 28px}.fm.big>div{align-self:center}
+.fm dl{margin-top:14px}.fm dl div{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:10px;padding:11px 0;border-top:1px solid var(--line);font-size:16.5px;line-height:1.5}.fm dt{color:var(--sub)}.fm dd{font-weight:600}
+.fm .go{margin-top:14px}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.g2:has(.panel){gap:36px}
+.wd{margin-top:56px}.fm.wd .sc{display:grid;grid-template-columns:560fr 560fr 1303fr;gap:18px;padding:32px;background:#e6ebf1}.wd .sc img{box-shadow:0 14px 30px -16px rgba(19,46,80,.45)}
+.wd dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px}.wd .cap{font-size:15px;margin-top:8px}
+.panel{border-top:2px solid var(--ink);padding-top:22px}.panel.gap,.g2.gap:has(.panel){margin-top:52px}
+.dev .flow{margin-top:16px;padding:0;border:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px}
+.flow li{position:relative;background:var(--gray);padding:16px 20px;font-size:16.5px;color:var(--sub);line-height:1.5}.flow li b{display:block;font-size:19px;color:var(--ink);letter-spacing:-.02em}
+.flow li+li::before{content:"";position:absolute;left:-25px;top:50%;width:11px;height:11px;margin-top:-6px;border:solid var(--navy);border-width:3px 3px 0 0;transform:rotate(45deg)}
+.md{margin-top:12px}.md div{display:grid;grid-template-columns:6em minmax(0,1fr);padding:12px 0;border-top:1px solid var(--line)}.md dt{font-weight:700}.md dd{color:var(--sub)}
+
+.field{padding:24px 0 clamp(56px,6.4vw,92px)}
+.field li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:8px 32px;align-items:baseline;padding:19px 0;border-top:1px solid var(--line)}.field ul{margin-top:28px;border-bottom:1px solid var(--line)}
+.field h3{font-size:clamp(20px,1.7vw,23px)}.field li p{font-size:17px;color:var(--sub)}
+.ct{background:radial-gradient(60% 130% at 100% 0,#2f74b0 0,rgba(47,116,176,0) 100%),#132e50;color:#fff;padding:clamp(56px,6.4vw,92px) 0}.ct :focus-visible{outline-color:#fff}
+.ct h2{font-size:20px}.ct .p{display:inline-block;font-size:clamp(36px,4vw,54px);font-weight:800;letter-spacing:-.06em;line-height:1.1;margin:8px 0 6px;white-space:nowrap}.ct .e{font-size:19px;font-weight:600;border-bottom:2px solid currentColor;padding-bottom:4px}
+footer{padding:30px 0}footer .w{display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:16px;color:var(--sub)}footer img{width:100px}footer a{padding:10px 0}
+
+@media(max-width:820px){
+.nav ul{display:none}.nav .tel{display:block}
+
+.top{padding-top:68px;background:#183359}.top picture img{position:static;height:auto}.top h1{margin-top:6px;font-size:clamp(21px,7.1vw,54px)}.do{grid-template-columns:1fr 1fr;gap:24px 20px;margin-top:40px}
+.run,.g2,.fm.big{grid-template-columns:minmax(0,1fr)}.fm.big .ph{border-right:0;border-bottom:1px solid var(--line)}.dev .flow{grid-template-columns:minmax(0,1fr);gap:26px}.flow li+li::before{left:50%;top:-22px;margin:0 0 0 -6px;transform:rotate(135deg)}.fm>div{padding:20px 20px 24px}.fm.wd .sc{grid-template-columns:1fr 1fr;gap:12px;padding:16px}.wd .sc img:last-child{grid-column:1/-1;order:-1}.wd dl{grid-template-columns:minmax(0,1fr)}.two{gap:40px}.main{grid-template-columns:minmax(0,1fr);gap:20px}.im{grid-template-columns:minmax(0,1fr);gap:22px}
+.field li{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="w"><a href="#top"><img src="img/logo_k.png" alt="COCKY" width="1400" height="352"></a>
+<ul><li><a href="#ads">광고</a></li><li><a href="#design">이미지</a></li><li><a href="#booking">예약 페이지</a></li><li><a href="#film">영상</a></li><li><a href="#contact">연락처</a></li></ul>
+<a class="tel" href="tel:01066986495">010-6698-6495</a></div></nav>
+<main>
+<header class="top" id="top"><picture><source media="(max-width:820px)" srcset="img/hero_ads_m.jpg"><img src="img/hero_ads.jpg" alt="인스타그램, 구글, 네이버, 메타 광고 성과가 오르는 그래프"></picture><div class="w">
+<h1 lang="en"><em>Marketing</em><br>Design · Development · Video</h1>
+<ul class="do"><li><b>기획</b><p>목표 · 타깃<br>매체별 예산</p></li><li><b>제작</b><p>광고 이미지 · 영상<br>홈페이지 · 예약 페이지</p></li><li><b>집행</b><p>메타 · 구글<br>네이버 · 모비온</p></li><li><b>데이터 취합</b><p>매체별 숫자 정리<br>결과 보고</p></li></ul>
+</div></header>
+
+<section id="ads"><div class="mk"><div class="w">
+<h2>연간 광고 집행비</h2>
+<p class="amt">1억<small>원대</small></p>
+<div class="r"><p><b>4개 매체</b><span>메타 · 구글 · 네이버 · 모비온</span></p><p><b>연 12회 이상</b><span>행사 기획 · 소재 제작 · 집행</span></p></div>
+</div>
+<div class="dash"><div class="w"><img src="img/dash2.jpg" alt="광고비, 매출, 전환율을 모은 광고 성과판" width="1536" height="430"></div></div></div>
+<div class="after"><div class="w"><p class="n">직접 제작한 광고 성과판, 화면 속 숫자는 예시 · 집행 실적은 헬리콘텍스 · 수피젠 광고 담당 기준</p>
+<div class="run"><h3>광고 운영 범위</h3><dl><div><dt>예산</dt><dd>연간 예산 설계 · 매체별 배분</dd></div><div><dt>집행</dt><dd>직접 집행 · 대행사 관리</dd></div><div><dt>측정</dt><dd>픽셀 · 전환 API · GA4 설정</dd></div><div><dt>데이터</dt><dd>매체별 성과 취합 · 실제 주문 대조</dd></div></dl></div>
+</div></div></section>
+
+<section class="ads" id="design"><div class="w"><div class="im"><div><h2>광고 이미지</h2><p class="cap">헬리콘텍스 메타 광고<br>게시물용 · 세로용</p></div><div class="pair"><img src="img/meta-ad-feed.jpg" alt="헬리콘텍스 하와이안 셔츠 광고, 게시물용" width="1080" height="1080"><img src="img/meta-ad-story.jpg" alt="같은 광고의 세로 화면용" width="1080" height="1920"></div></div>
+<div class="sh"><h3>원픽클로즈 졸업식 기획 광고</h3><div class="ar"><button type="button" aria-label="이전 이미지" disabled>←</button><button type="button" aria-label="다음 이미지">→</button></div></div></div>
+<div class="sl" tabindex="0" role="group" aria-label="원픽클로즈 졸업식 기획 광고 6장"><img src="img/op_1.jpg" alt="교복 다음엔 뭐 입지, 표지" width="864" height="1080"><img src="img/op_2.jpg" alt="헤이즈 레글런 헨리넥 니트" width="864" height="1080"><img src="img/op_3.jpg" alt="레글런 블루종 후드 자켓" width="864" height="1080"><img src="img/op_4.jpg" alt="로얄 레글런 워셔블 니트" width="864" height="1080"><img src="img/op_5.jpg" alt="니트 2종 할인" width="864" height="1080"><img src="img/op_6.jpg" alt="원픽클로즈에서 사이즈 보기" width="864" height="1080"></div>
+</section>
+
+<section class="dev" id="booking"><div class="w"><h2>홈페이지 · 예약 페이지</h2>
+<article class="fm big first"><a class="ph" href="https://element-model.com/contact_model.html" target="_blank" rel="noopener"><img src="img/el_form.jpg" alt="모델 섭외 예약 페이지 PC 화면"></a><div><h3>모델 섭외 예약 페이지</h3><dl><div><dt>고객</dt><dd>모델 에이전시 엘리먼트</dd></div><div><dt>항목</dt><dd>날짜 · 시간 · 촬영 종류 · 모델 선택</dd></div><div><dt>접수</dt><dd>메일 연동, 바로 확인</dd></div></dl><a class="go" href="https://element-model.com/contact_model.html" target="_blank" rel="noopener">예약 페이지 열기<span aria-hidden="true"> →</span></a></div></article>
+<div class="g2 gap">
+<article class="fm"><a class="ph" href="https://element-model.com/" target="_blank" rel="noopener"><img src="img/el_main.jpg" alt="엘리먼트 홈페이지 메인 PC 화면"></a><div><h3>엘리먼트 홈페이지</h3><dl><div><dt>구성</dt><dd>모델 소개 · 화보 · 회사 소개 · 문의</dd></div><div><dt>화면</dt><dd>PC · 태블릿 · 휴대폰 반응형</dd></div></dl><a class="go" href="https://element-model.com/" target="_blank" rel="noopener">홈페이지 열기<span aria-hidden="true"> →</span></a></div></article>
+<article class="fm"><a class="ph" href="https://element-model.com/full_package.html" target="_blank" rel="noopener"><img src="img/el_pack.jpg" alt="엘리먼트 풀패키지 소개 페이지 PC 화면"></a><div><h3>풀패키지 소개 페이지</h3><dl><div><dt>구성</dt><dd>서비스 · 진행 방식 · 작업 이미지</dd></div><div><dt>연결</dt><dd>문의 작성 · 카카오톡 실시간 문의</dd></div></dl><a class="go" href="https://element-model.com/full_package.html" target="_blank" rel="noopener">풀패키지 열기<span aria-hidden="true"> →</span></a></div></article>
+</div>
+<div class="panel gap"><h3>광고에서 방문 예약까지</h3><ol class="flow"><li><b>광고</b>지역 · 나이 타깃</li><li><b>예약 페이지</b>방문 날짜 · 시간 선택</li><li><b>접수</b>폼 · 구글폼 · 전화</li><li><b>명단 전달</b>예약자 취합 · 정리</li></ol></div>
+<div class="g2 gap">
+<div class="panel"><h3>접수 방식</h3><dl class="md"><div><dt>예약 폼</dt><dd>사이트에 맞춘 항목 구성 · 메일 알림</dd></div><div><dt>구글폼</dt><dd>폼 제작 · 응답 시트 취합</dd></div><div><dt>전화</dt><dd>버튼을 누르면 바로 연결</dd></div></dl></div>
+<div class="panel"><h3>신청자 취합 · 선정</h3><dl class="md"><div><dt>방문 예약</dt><dd>날짜별 예약자 명단 정리</dd></div><div><dt>서포터즈</dt><dd>모집 · 신청 취합 · 선정</dd></div><div><dt>앰버서더</dt><dd>지원자 비교 · 선정</dd></div></dl></div>
+</div>
+<article class="fm wd"><div class="sc"><img src="img/wd_open.jpg" alt="봉투가 열리는 모바일 청첩장 첫 화면" width="560" height="1091"><img src="img/wd_check.jpg" alt="하객이 이름을 남기는 참석 인증 화면" width="560" height="1091"><img src="img/wd_admin.jpg" alt="참석 인원과 명단이 모이는 관리자 페이지" width="1240" height="1038"></div>
+<div><h3>모바일 청첩장 · 관리자 페이지</h3><dl><div><dt>접수</dt><dd>현장 QR 참석 인증, 축하 메시지</dd></div><div><dt>저장</dt><dd>서버 연동, 실시간 데이터 저장</dd></div><div><dt>관리</dt><dd>인원 집계 · 명단 확인 · 메시지 수정</dd></div></dl><p class="cap">화면 속 이름 · 숫자는 예시</p></div></article>
+</div></section>
+
+<section class="film" id="film"><div class="w"><h2>관공서 영상</h2><p class="cap">주요 장면 편집본 · 소리 없음 · 전체 영상은 요청 시 전달</p>
+<article class="fm big first"><video controls muted playsinline preload="none" poster="img/g_info.jpg" src="img/v_gwonseon.mp4" aria-label="권선1동 공영주차장 준공영상 주요 장면"></video><div><h3>수원시 권선1동<br>공영주차장</h3><dl><div><dt>영상</dt><dd>준공식 상영용, 2분 13초</dd></div><div><dt>내용</dt><dd>옛 청사 철거부터 122면 주차장 완공까지</dd></div><div><dt>구성</dt><dd>콘티, 편집, 자막, 내레이션, 배경음악</dd></div></dl></div></article>
+<div class="g2 gap">
+<article class="fm"><video controls muted playsinline preload="none" poster="img/r_map.jpg" src="img/v_road.mp4" aria-label="제요~신필 농어촌도로 개통 영상 주요 장면"></video><div><h3>이천시 제요~신필 농어촌도로</h3><dl><div><dt>영상</dt><dd>도로 개통 영상, 1분 19초</dd></div><div><dt>내용</dt><dd>3.59km 도로 확장·포장 공사와 개통</dd></div><div><dt>구성</dt><dd>공사 사진, 노선 지도, 항공 장면, 연혁</dd></div></dl></div></article>
+<article class="fm"><video controls muted playsinline preload="none" poster="img/s_ba.jpg" src="img/v_sogori.mp4" aria-label="소고리 준공영상 주요 장면"></video><div><h3>이천시 소고리 도시생태축 복원사업</h3><dl><div><dt>영상</dt><dd>준공식 상영용, 2분 40초</dd></div><div><dt>내용</dt><dd>폐기물매립장이 생태공간으로 바뀐 과정</dd></div><div><dt>구성</dt><dd>위치 지도, 연혁, 공사 전후 비교, 주민 인터뷰 자막</dd></div></dl></div></article>
+</div>
+</div></section>
+
+<section class="field"><div class="w"><h2>작업 분야</h2><ul>
+<li><h3>관공서 영상 · 홍보</h3><p>준공식 · 행사 영상, 온라인 홍보, 결과 보고</p></li>
+<li><h3>예약 서비스 · 사후 관리</h3><p>지역 타깃 광고, 예약 페이지 제작 · 관리, 예약자 명단 전달</p></li>
+<li><h3>쇼핑몰 광고 · 디자인</h3><p>배너 · 상세페이지, 메타 · 네이버 · 구글 광고, 매출 보고</p></li>
+</ul></div></section>
+
+<section class="ct" id="contact"><div class="w"><h2 lang="en">Contact</h2><div><a class="p" href="tel:01066986495">010-6698-6495</a></div><a class="e" href="mailto:cockyofficial@naver.com">cockyofficial@naver.com</a></div></section>
+</main>
+<footer><div class="w"><img src="img/logo_k.png" alt="COCKY" width="1400" height="352"></div></footer>
+<script>(function(){var s=document.querySelector('.sl'),b=document.querySelectorAll('.ar button');function go(d){s.scrollBy({left:d*(s.children[1].offsetLeft-s.children[0].offsetLeft),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}function u(){b[0].disabled=s.scrollLeft<4;b[1].disabled=s.scrollLeft>s.scrollWidth-s.clientWidth-4}b[0].onclick=function(){go(-1)};b[1].onclick=function(){go(1)};s.addEventListener('scroll',u,{passive:true});addEventListener('resize',u);u();var n=document.querySelector('.nav');function v(){n.classList.toggle('on',scrollY>40)}addEventListener('scroll',v,{passive:true});v()})()</script>
+</body>
+</html>
